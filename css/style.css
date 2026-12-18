@@ -1972,3 +1972,15 @@ body.no-scroll {
     .ny-block { margin-bottom: 44px; }
     .ny-price-new { font-size: 2.2rem; }
 }
+
+.ny-bottom-cta { text-align: center; margin-top: 50px; }
+.ny-bottom-cta p { color: #fff; font-size: 1.15rem; margin-bottom: 18px; }
+.ny-bottom-cta .ny-cta { display: inline-flex; min-width: 300px; font-size: 1.15rem; padding: 18px 32px; }
+@media (max-width: 900px) { .ny-bottom-cta .ny-cta { display: flex; min-width: 0; width: 100%; } }
+/* Бірінші экранды қысқарту */
+.hero { height: 55vh; min-height: 380px; background-size: cover; background-position: center 35%; }
+.hero-subtitle { margin-bottom: 0; }
+@media (max-width: 768px) {
+    .hero { height: 48svh; min-height: 300px; }
+    .hero::before { background-position: center 35%; }
+}
